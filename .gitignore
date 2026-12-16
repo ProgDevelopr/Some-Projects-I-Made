@@ -4,3 +4,5 @@ list_files.py
 bilisim
 __pycache__/
 *.pyc
+*.yaml
+*.json
