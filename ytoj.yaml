@@ -1,8 +1,0 @@
-Jobs:
-  - Job: Data_Engineer 
-    Salary: 500
-  - Job: Data_Scientist
-    Salary: 400
-  - Job: Data_Analyst 
-    Salary: 375
-OverallSalary: 1275
