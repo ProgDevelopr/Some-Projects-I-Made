@@ -1,0 +1,6 @@
+*.txt
+list_files.py
+.vscode/
+bilisim
+__pycache__/
+*.pyc
