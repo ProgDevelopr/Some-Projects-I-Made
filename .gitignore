@@ -1,8 +1,10 @@
+.gitignore
 *.txt
 list_files.py
 .vscode/
-bilisim
+bilisim/
 __pycache__/
 *.pyc
+.git/
 *.yaml
 *.json
