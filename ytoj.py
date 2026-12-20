@@ -1,8 +1,8 @@
 """11.12.2026"""
 
 from argparse import ArgumentParser
-from os.path import isfile
 from json import dump
+from os.path import isfile
 
 from yaml import safe_load
 

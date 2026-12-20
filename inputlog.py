@@ -1,9 +1,8 @@
 """01.12.2026"""
 
 from argparse import ArgumentParser
-from os.path import isfile
 from os import name
-
+from os.path import isfile
 from subprocess import run
 
 

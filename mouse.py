@@ -2,8 +2,8 @@
 
 from time import sleep
 
-from pyautogui import position, moveTo, size
 from keyboard import is_pressed as p
+from pyautogui import moveTo, position, size
 
 move_x, move_y = size()[0] // 2, size()[-1] // 2
 while True:

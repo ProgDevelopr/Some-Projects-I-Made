@@ -1,12 +1,12 @@
 """12.12.2026"""
 
-from time import sleep
-from typing import NoReturn
+from json import dump, load
+from json.decoder import JSONDecodeError as jsonde
 from os import name, system
 from os.path import isfile
 from sys import exit as e
-from json import load, dump
-from json.decoder import JSONDecodeError as jsonde
+from time import sleep
+from typing import NoReturn
 
 from keyboard import read_key
 

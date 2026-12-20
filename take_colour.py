@@ -2,8 +2,8 @@
 
 from time import sleep
 
-from pyautogui import pixel, position
 from keyboard import is_pressed as press
+from pyautogui import pixel, position
 
 
 def to_hex(channel):

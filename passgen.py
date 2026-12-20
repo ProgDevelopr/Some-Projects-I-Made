@@ -1,8 +1,8 @@
 """24.11.2026"""
 
 from argparse import ArgumentParser
-from string import digits, punctuation, ascii_letters
 from random import choice
+from string import ascii_letters, digits, punctuation
 
 p = ArgumentParser()
 p.add_argument("--len", "-l", type=int, default=10)

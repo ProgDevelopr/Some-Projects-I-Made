@@ -2,6 +2,7 @@
 
 from random import choice
 from string import hexdigits
+
 from rich.console import Console
 
 BLOCK = "██"

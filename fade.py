@@ -1,8 +1,8 @@
 """19.11.2026"""
 
-from time import sleep
 from argparse import ArgumentParser
 from random import randint
+from time import sleep
 
 p = ArgumentParser()
 p.add_argument("sentence", nargs="+")

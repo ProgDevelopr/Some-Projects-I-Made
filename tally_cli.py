@@ -1,6 +1,6 @@
 """20.11.2026"""
 
-from os import system, name
+from os import name, system
 from time import sleep
 
 

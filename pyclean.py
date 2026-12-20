@@ -1,8 +1,8 @@
 """12.12.2026"""
 
-from shutil import rmtree
-from os.path import isdir, splitext
 from os import listdir, remove
+from os.path import isdir, splitext
+from shutil import rmtree
 
 if isdir("__pycache__"):
     rmtree("__pycache__")

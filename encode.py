@@ -1,7 +1,7 @@
 """22.11.2026"""
 
 from argparse import ArgumentParser
-from os.path import isfile, abspath
+from os.path import abspath, isfile
 from time import perf_counter as pc
 
 LEVEL = 7

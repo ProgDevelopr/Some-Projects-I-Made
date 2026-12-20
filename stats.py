@@ -1,7 +1,7 @@
 """24.11.2026"""
 
-from statistics import multimode, mean
 from argparse import ArgumentParser
+from statistics import mean, multimode
 
 
 def median(l):

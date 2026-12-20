@@ -4,7 +4,7 @@ from argparse import ArgumentParser
 from random import randint
 from time import sleep
 
-from pyautogui import size, moveTo, FailSafeException
+from pyautogui import FailSafeException, moveTo, size
 
 p = ArgumentParser()
 p.add_argument("--wait", "-w", type=float, default=0.75)
