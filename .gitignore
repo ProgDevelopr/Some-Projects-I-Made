@@ -2,9 +2,10 @@
 *.txt
 list_files.py
 .vscode/
-bilisim/
+cs/
 __pycache__/
 *.pyc
 .git/
 *.yaml
 *.json
+*.csv

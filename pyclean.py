@@ -11,6 +11,7 @@ ILLEGAL_EXTENSIONS = (".exe", ".pyc")  # Removes any file containing binary info
 for item in listdir():
     if splitext(item)[-1] in ILLEGAL_EXTENSIONS:
         try:
+            print(f"Found {item}...")
             remove(item)
         except OSError as err:
             print(f"Couldn't remove {item}: {err}")
