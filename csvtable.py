@@ -70,7 +70,7 @@ def main() -> None:
         max_lengths = {k: len(k) for k in content[0]}
         for row in content:
             for k, v in row.items():
-                max_lengths[k] = max(len(v), max_lengths[k])
+                max_lengths[k] = max(len(v), 0 if k is None else max_lengths[k])
 
         text_file: str = f"{splitext(file)[0]}.txt"
         separator: str = separator_line(list(max_lengths.values()))
