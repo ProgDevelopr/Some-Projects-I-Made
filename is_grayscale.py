@@ -4,7 +4,7 @@ from argparse import ArgumentParser
 from string import hexdigits
 
 
-def format_hex_len(*args):
+def format_hex_len(*args) -> int:
     """
     Returns the count of distinct channels in given RGB value.
 

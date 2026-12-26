@@ -78,9 +78,13 @@ def main() -> None:
         print(f'Writing to "{text_file}"...')
         with open(text_file, "w", encoding="utf-8") as f:
             f.write(separator)
-            f.write(f"{format_row(list(content[0].keys()), list(max_lengths.values()))}{separator}")
+            f.write(
+                f"{format_row(list(content[0].keys()), list(max_lengths.values()))}{separator}"
+            )
             for row in content:
-                f.write(f"{format_row(list(row.values()), list(max_lengths.values()))}{separator}")
+                f.write(
+                    f"{format_row(list(row.values()), list(max_lengths.values()))}{separator}"
+                )
 
         print(f"Written {len(content)} row(s).\n")
 

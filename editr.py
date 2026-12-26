@@ -25,7 +25,7 @@ def save_f() -> None:
     """Saves the current file."""
     if file_path.strip():
         with open(file_path, "w", encoding="utf-8") as f:
-            f.write(textbox.get("0.0", "end"))
+            f.write(textbox.get(index1="0.0", index2="end"))
 
 
 button_font = ("Consolas", 11)
